@@ -1,0 +1,51 @@
+.mvd-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-left: 6px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(0, 132, 255, 0.14);
+  color: #0084ff;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+  vertical-align: middle;
+  z-index: 10;
+}
+
+.mvd-download-btn:hover {
+  background-color: rgba(0, 132, 255, 0.25);
+  transform: scale(1.06);
+}
+
+.mvd-download-btn:active {
+  transform: scale(0.95);
+}
+
+.mvd-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: rgba(24, 25, 26, 0.92);
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  z-index: 999999;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+}
+
+.mvd-toast.mvd-toast-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

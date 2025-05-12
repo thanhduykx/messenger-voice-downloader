@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messenger Voice Downloader</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="title-wrap">
+        <span class="logo-dot"></span>
+        <h1>Voice Downloader</h1>
+      </div>
+      <button id="clearBtn" class="clear-btn" title="Xóa danh sách">Xóa</button>
+    </header>
+
+    <p class="hint">
+      Mở cuộc trò chuyện trên Messenger Web và bấm <strong>Phát</strong> ghi âm nếu chưa thấy file xuất hiện.
+    </p>
+
+    <div id="list" class="list"></div>
+    <div id="empty" class="empty">
+      Chưa phát hiện file ghi âm nào trong tab này.
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
