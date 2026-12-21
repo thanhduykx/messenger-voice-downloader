@@ -51,3 +51,11 @@ Do not attach private chat screenshots, audio files, cookies or signed media URL
 - `popup.*`: shows the list and download/clear actions.
 
 There is no package installation or compilation step. For a syntax check, run `node --check` on each JavaScript file. Syntax checks do not establish live Messenger compatibility.
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
